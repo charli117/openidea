@@ -1,0 +1,39 @@
+crates/ide-agent/src/lib.rs
+  bb1dd0ec3f6a1498 718-719,728-765,1847-1850,1988,2002
+crates/ide-agent/src/model.rs
+  bb1dd0ec3f6a1498 854-865,882-885
+crates/ide-host/src/automations/mod.rs
+  bb1dd0ec3f6a1498 1991
+src/features/plugins/decorationHover.ts
+  bb1dd0ec3f6a1498 16,189,192-195,199
+src/features/plugins/decorations.ts
+  bb1dd0ec3f6a1498 560-563
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.9.0",
+  "base_commit_sha": "e99ea132712398cc645f0a5ae9c52d100d05adb3",
+  "prompts": {
+    "bb1dd0ec3f6a1498": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "1d03e739-40b7-4e84-bd17-57e0eebf542f",
+        "model": "ccs-claude-qwen4-max--qwen4-max"
+      },
+      "human_author": "罗威 <luowei@cvte.com>",
+      "messages": [],
+      "total_additions": 248,
+      "total_deletions": 72,
+      "accepted_lines": 74,
+      "overriden_lines": 0,
+      "messages_url": "https://gitai.gz.cvte.cn/cas/78c6cc463136766d19169f34ebf8655c690e58e10f2cd6e8b5dc677cfcfe0e45",
+      "token_usage": {
+        "input_tokens": 2837,
+        "output_tokens": 460210,
+        "cache_read_tokens": 91545384,
+        "cache_creation_tokens": 2647741,
+        "total_cost": null
+      }
+    }
+  }
+}
